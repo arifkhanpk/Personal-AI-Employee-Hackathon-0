@@ -1,0 +1,633 @@
+[2026-02-26 21:37:53] Starting continuous orchestration (check interval: 30s)
+[2026-02-26 21:37:53] Starting orchestration cycle...
+[2026-02-26 21:39:11] Starting continuous orchestration (check interval: 30s)
+[2026-02-26 21:39:11] Starting orchestration cycle...
+[2026-02-26 21:39:11] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 21:39:11] Found 2 pending item(s)
+[2026-02-26 21:39:11] Triggering Claude Code...
+[2026-02-26 21:39:11] ERROR: Claude Code not found. Please install: npm install -g @anthropic/claude-code
+[2026-02-26 21:39:11] Processing cycle had errors
+[2026-02-26 21:39:11] Orchestration cycle complete
+[2026-02-26 21:39:41] Starting orchestration cycle...
+[2026-02-26 21:39:41] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 21:39:41] Found 2 pending item(s)
+[2026-02-26 21:39:41] Triggering Claude Code...
+[2026-02-26 21:39:41] ERROR: Claude Code not found. Please install: npm install -g @anthropic/claude-code
+[2026-02-26 21:39:41] Processing cycle had errors
+[2026-02-26 21:39:41] Orchestration cycle complete
+[2026-02-26 21:40:11] Starting orchestration cycle...
+[2026-02-26 21:40:11] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 21:40:11] Found 2 pending item(s)
+[2026-02-26 21:40:11] Triggering Claude Code...
+[2026-02-26 21:40:11] ERROR: Claude Code not found. Please install: npm install -g @anthropic/claude-code
+[2026-02-26 21:40:11] Processing cycle had errors
+[2026-02-26 21:40:11] Orchestration cycle complete
+[2026-02-26 21:40:41] Starting orchestration cycle...
+[2026-02-26 21:40:41] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 21:40:41] Found 2 pending item(s)
+[2026-02-26 21:40:41] Triggering Claude Code...
+[2026-02-26 21:40:41] ERROR: Claude Code not found. Please install: npm install -g @anthropic/claude-code
+[2026-02-26 21:40:41] Processing cycle had errors
+[2026-02-26 21:40:41] Orchestration cycle complete
+[2026-02-26 21:41:11] Starting orchestration cycle...
+[2026-02-26 21:41:11] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 21:41:11] Found 2 pending item(s)
+[2026-02-26 21:41:11] Triggering Claude Code...
+[2026-02-26 21:41:11] ERROR: Claude Code not found. Please install: npm install -g @anthropic/claude-code
+[2026-02-26 21:41:11] Processing cycle had errors
+[2026-02-26 21:41:11] Orchestration cycle complete
+[2026-02-26 21:41:41] Starting orchestration cycle...
+[2026-02-26 21:41:41] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 21:41:41] Found 2 pending item(s)
+[2026-02-26 21:41:41] Triggering Claude Code...
+[2026-02-26 21:41:41] ERROR: Claude Code not found. Please install: npm install -g @anthropic/claude-code
+[2026-02-26 21:41:41] Processing cycle had errors
+[2026-02-26 21:41:41] Orchestration cycle complete
+[2026-02-26 21:42:11] Starting orchestration cycle...
+[2026-02-26 21:42:11] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 21:42:11] Found 2 pending item(s)
+[2026-02-26 21:42:11] Triggering Claude Code...
+[2026-02-26 21:42:11] ERROR: Claude Code not found. Please install: npm install -g @anthropic/claude-code
+[2026-02-26 21:42:11] Processing cycle had errors
+[2026-02-26 21:42:11] Orchestration cycle complete
+[2026-02-26 21:42:41] Starting orchestration cycle...
+[2026-02-26 21:42:41] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 21:42:41] Found 2 pending item(s)
+[2026-02-26 21:42:41] Triggering Claude Code...
+[2026-02-26 21:42:41] ERROR: Claude Code not found. Please install: npm install -g @anthropic/claude-code
+[2026-02-26 21:42:41] Processing cycle had errors
+[2026-02-26 21:42:41] Orchestration cycle complete
+[2026-02-26 21:43:11] Starting orchestration cycle...
+[2026-02-26 21:43:11] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 21:43:11] Found 2 pending item(s)
+[2026-02-26 21:43:11] Triggering Claude Code...
+[2026-02-26 21:43:11] ERROR: Claude Code not found. Please install: npm install -g @anthropic/claude-code
+[2026-02-26 21:43:11] Processing cycle had errors
+[2026-02-26 21:43:11] Orchestration cycle complete
+[2026-02-26 21:43:41] Starting orchestration cycle...
+[2026-02-26 21:43:41] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 21:43:41] Found 2 pending item(s)
+[2026-02-26 21:43:41] Triggering Claude Code...
+[2026-02-26 21:43:41] ERROR: Claude Code not found. Please install: npm install -g @anthropic/claude-code
+[2026-02-26 21:43:41] Processing cycle had errors
+[2026-02-26 21:43:41] Orchestration cycle complete
+[2026-02-26 21:44:11] Starting orchestration cycle...
+[2026-02-26 21:44:11] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 21:44:11] Found 2 pending item(s)
+[2026-02-26 21:44:11] Triggering Claude Code...
+[2026-02-26 21:44:11] ERROR: Claude Code not found. Please install: npm install -g @anthropic/claude-code
+[2026-02-26 21:44:11] Processing cycle had errors
+[2026-02-26 21:44:11] Orchestration cycle complete
+[2026-02-26 21:44:41] Starting orchestration cycle...
+[2026-02-26 21:44:41] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 21:44:41] Found 2 pending item(s)
+[2026-02-26 21:44:41] Triggering Claude Code...
+[2026-02-26 21:44:41] ERROR: Claude Code not found. Please install: npm install -g @anthropic/claude-code
+[2026-02-26 21:44:41] Processing cycle had errors
+[2026-02-26 21:44:41] Orchestration cycle complete
+[2026-02-26 21:45:11] Starting orchestration cycle...
+[2026-02-26 21:45:11] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 21:45:11] Found 2 pending item(s)
+[2026-02-26 21:45:11] Triggering Claude Code...
+[2026-02-26 21:45:11] ERROR: Claude Code not found. Please install: npm install -g @anthropic/claude-code
+[2026-02-26 21:45:11] Processing cycle had errors
+[2026-02-26 21:45:11] Orchestration cycle complete
+[2026-02-26 21:45:41] Starting orchestration cycle...
+[2026-02-26 21:45:41] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 21:45:41] Found 2 pending item(s)
+[2026-02-26 21:45:41] Triggering Claude Code...
+[2026-02-26 21:45:41] ERROR: Claude Code not found. Please install: npm install -g @anthropic/claude-code
+[2026-02-26 21:45:41] Processing cycle had errors
+[2026-02-26 21:45:41] Orchestration cycle complete
+[2026-02-26 21:46:11] Starting orchestration cycle...
+[2026-02-26 21:46:11] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 21:46:11] Found 2 pending item(s)
+[2026-02-26 21:46:11] Triggering Claude Code...
+[2026-02-26 21:46:11] ERROR: Claude Code not found. Please install: npm install -g @anthropic/claude-code
+[2026-02-26 21:46:11] Processing cycle had errors
+[2026-02-26 21:46:11] Orchestration cycle complete
+[2026-02-26 21:46:41] Starting orchestration cycle...
+[2026-02-26 21:46:41] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 21:46:41] Found 2 pending item(s)
+[2026-02-26 21:46:41] Triggering Claude Code...
+[2026-02-26 21:46:41] ERROR: Claude Code not found. Please install: npm install -g @anthropic/claude-code
+[2026-02-26 21:46:41] Processing cycle had errors
+[2026-02-26 21:46:41] Orchestration cycle complete
+[2026-02-26 21:47:11] Starting orchestration cycle...
+[2026-02-26 21:47:11] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 21:47:11] Found 2 pending item(s)
+[2026-02-26 21:47:11] Triggering Claude Code...
+[2026-02-26 21:47:11] ERROR: Claude Code not found. Please install: npm install -g @anthropic/claude-code
+[2026-02-26 21:47:11] Processing cycle had errors
+[2026-02-26 21:47:11] Orchestration cycle complete
+[2026-02-26 21:47:41] Starting orchestration cycle...
+[2026-02-26 21:47:41] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 21:47:41] Found 2 pending item(s)
+[2026-02-26 21:47:41] Triggering Claude Code...
+[2026-02-26 21:47:41] ERROR: Claude Code not found. Please install: npm install -g @anthropic/claude-code
+[2026-02-26 21:47:41] Processing cycle had errors
+[2026-02-26 21:47:41] Orchestration cycle complete
+[2026-02-26 21:48:11] Starting orchestration cycle...
+[2026-02-26 21:48:11] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 21:48:11] Found 2 pending item(s)
+[2026-02-26 21:48:11] Triggering Claude Code...
+[2026-02-26 21:48:12] ERROR: Claude Code not found. Please install: npm install -g @anthropic/claude-code
+[2026-02-26 21:48:12] Processing cycle had errors
+[2026-02-26 21:48:12] Orchestration cycle complete
+[2026-02-26 21:48:42] Starting orchestration cycle...
+[2026-02-26 21:48:42] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 21:48:42] Found 2 pending item(s)
+[2026-02-26 21:48:42] Triggering Claude Code...
+[2026-02-26 21:48:42] ERROR: Claude Code not found. Please install: npm install -g @anthropic/claude-code
+[2026-02-26 21:48:42] Processing cycle had errors
+[2026-02-26 21:48:42] Orchestration cycle complete
+[2026-02-26 21:49:12] Starting orchestration cycle...
+[2026-02-26 21:49:12] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 21:49:12] Found 2 pending item(s)
+[2026-02-26 21:49:12] Triggering Claude Code...
+[2026-02-26 21:49:12] ERROR: Claude Code not found. Please install: npm install -g @anthropic/claude-code
+[2026-02-26 21:49:12] Processing cycle had errors
+[2026-02-26 21:49:12] Orchestration cycle complete
+[2026-02-26 21:49:42] Starting orchestration cycle...
+[2026-02-26 21:49:42] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 21:49:42] Found 2 pending item(s)
+[2026-02-26 21:49:42] Triggering Claude Code...
+[2026-02-26 21:49:42] ERROR: Claude Code not found. Please install: npm install -g @anthropic/claude-code
+[2026-02-26 21:49:42] Processing cycle had errors
+[2026-02-26 21:49:42] Orchestration cycle complete
+[2026-02-26 21:50:12] Starting orchestration cycle...
+[2026-02-26 21:50:12] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 21:50:12] Found 2 pending item(s)
+[2026-02-26 21:50:12] Triggering Claude Code...
+[2026-02-26 21:50:12] ERROR: Claude Code not found. Please install: npm install -g @anthropic/claude-code
+[2026-02-26 21:50:12] Processing cycle had errors
+[2026-02-26 21:50:12] Orchestration cycle complete
+[2026-02-26 21:50:42] Starting orchestration cycle...
+[2026-02-26 21:50:42] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 21:50:42] Found 2 pending item(s)
+[2026-02-26 21:50:42] Triggering Claude Code...
+[2026-02-26 21:50:42] ERROR: Claude Code not found. Please install: npm install -g @anthropic/claude-code
+[2026-02-26 21:50:42] Processing cycle had errors
+[2026-02-26 21:50:42] Orchestration cycle complete
+[2026-02-26 21:51:12] Starting orchestration cycle...
+[2026-02-26 21:51:12] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 21:51:12] Found 2 pending item(s)
+[2026-02-26 21:51:12] Triggering Claude Code...
+[2026-02-26 21:51:12] ERROR: Claude Code not found. Please install: npm install -g @anthropic/claude-code
+[2026-02-26 21:51:12] Processing cycle had errors
+[2026-02-26 21:51:12] Orchestration cycle complete
+[2026-02-26 21:51:42] Starting orchestration cycle...
+[2026-02-26 21:51:42] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 21:51:42] Found 2 pending item(s)
+[2026-02-26 21:51:42] Triggering Claude Code...
+[2026-02-26 21:51:42] ERROR: Claude Code not found. Please install: npm install -g @anthropic/claude-code
+[2026-02-26 21:51:42] Processing cycle had errors
+[2026-02-26 21:51:42] Orchestration cycle complete
+[2026-02-26 22:10:38] Starting continuous orchestration (check interval: 30s)
+[2026-02-26 22:10:38] Starting orchestration cycle...
+[2026-02-26 22:10:38] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:10:38] Found 2 pending item(s)
+[2026-02-26 22:10:38] Triggering Qwen Code...
+[2026-02-26 22:10:38] ERROR: Qwen Code not found. Please install Qwen Code first.
+[2026-02-26 22:10:38] Processing cycle had errors
+[2026-02-26 22:10:38] Orchestration cycle complete
+[2026-02-26 22:11:08] Starting orchestration cycle...
+[2026-02-26 22:11:08] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:11:08] Found 2 pending item(s)
+[2026-02-26 22:11:08] Triggering Qwen Code...
+[2026-02-26 22:11:08] ERROR: Qwen Code not found. Please install Qwen Code first.
+[2026-02-26 22:11:08] Processing cycle had errors
+[2026-02-26 22:11:08] Orchestration cycle complete
+[2026-02-26 22:11:38] Starting orchestration cycle...
+[2026-02-26 22:11:38] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:11:38] Found 2 pending item(s)
+[2026-02-26 22:11:38] Triggering Qwen Code...
+[2026-02-26 22:11:38] ERROR: Qwen Code not found. Please install Qwen Code first.
+[2026-02-26 22:11:38] Processing cycle had errors
+[2026-02-26 22:11:38] Orchestration cycle complete
+[2026-02-26 22:12:08] Starting orchestration cycle...
+[2026-02-26 22:12:08] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:12:08] Found 2 pending item(s)
+[2026-02-26 22:12:08] Triggering Qwen Code...
+[2026-02-26 22:12:08] ERROR: Qwen Code not found. Please install Qwen Code first.
+[2026-02-26 22:12:08] Processing cycle had errors
+[2026-02-26 22:12:08] Orchestration cycle complete
+[2026-02-26 22:12:38] Starting orchestration cycle...
+[2026-02-26 22:12:38] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:12:38] Found 2 pending item(s)
+[2026-02-26 22:12:38] Triggering Qwen Code...
+[2026-02-26 22:12:39] ERROR: Qwen Code not found. Please install Qwen Code first.
+[2026-02-26 22:12:39] Processing cycle had errors
+[2026-02-26 22:12:39] Orchestration cycle complete
+[2026-02-26 22:13:09] Starting orchestration cycle...
+[2026-02-26 22:13:09] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:13:09] Found 2 pending item(s)
+[2026-02-26 22:13:09] Triggering Qwen Code...
+[2026-02-26 22:13:09] ERROR: Qwen Code not found. Please install Qwen Code first.
+[2026-02-26 22:13:09] Processing cycle had errors
+[2026-02-26 22:13:09] Orchestration cycle complete
+[2026-02-26 22:13:39] Starting orchestration cycle...
+[2026-02-26 22:13:39] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:13:39] Found 2 pending item(s)
+[2026-02-26 22:13:39] Triggering Qwen Code...
+[2026-02-26 22:13:39] ERROR: Qwen Code not found. Please install Qwen Code first.
+[2026-02-26 22:13:39] Processing cycle had errors
+[2026-02-26 22:13:39] Orchestration cycle complete
+[2026-02-26 22:14:09] Starting orchestration cycle...
+[2026-02-26 22:14:09] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:14:09] Found 2 pending item(s)
+[2026-02-26 22:14:09] Triggering Qwen Code...
+[2026-02-26 22:14:09] ERROR: Qwen Code not found. Please install Qwen Code first.
+[2026-02-26 22:14:09] Processing cycle had errors
+[2026-02-26 22:14:09] Orchestration cycle complete
+[2026-02-26 22:14:39] Starting orchestration cycle...
+[2026-02-26 22:14:39] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:14:39] Found 2 pending item(s)
+[2026-02-26 22:14:39] Triggering Qwen Code...
+[2026-02-26 22:14:39] ERROR: Qwen Code not found. Please install Qwen Code first.
+[2026-02-26 22:14:39] Processing cycle had errors
+[2026-02-26 22:14:39] Orchestration cycle complete
+[2026-02-26 22:15:09] Starting orchestration cycle...
+[2026-02-26 22:15:09] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:15:09] Found 2 pending item(s)
+[2026-02-26 22:15:09] Triggering Qwen Code...
+[2026-02-26 22:15:09] ERROR: Qwen Code not found. Please install Qwen Code first.
+[2026-02-26 22:15:09] Processing cycle had errors
+[2026-02-26 22:15:09] Orchestration cycle complete
+[2026-02-26 22:15:39] Starting orchestration cycle...
+[2026-02-26 22:15:39] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:15:39] Found 2 pending item(s)
+[2026-02-26 22:15:39] Triggering Qwen Code...
+[2026-02-26 22:15:39] ERROR: Qwen Code not found. Please install Qwen Code first.
+[2026-02-26 22:15:39] Processing cycle had errors
+[2026-02-26 22:15:39] Orchestration cycle complete
+[2026-02-26 22:16:09] Starting orchestration cycle...
+[2026-02-26 22:16:09] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:16:09] Found 2 pending item(s)
+[2026-02-26 22:16:09] Triggering Qwen Code...
+[2026-02-26 22:16:09] ERROR: Qwen Code not found. Please install Qwen Code first.
+[2026-02-26 22:16:09] Processing cycle had errors
+[2026-02-26 22:16:09] Orchestration cycle complete
+[2026-02-26 22:16:39] Starting orchestration cycle...
+[2026-02-26 22:16:39] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:16:39] Found 2 pending item(s)
+[2026-02-26 22:16:39] Triggering Qwen Code...
+[2026-02-26 22:16:39] ERROR: Qwen Code not found. Please install Qwen Code first.
+[2026-02-26 22:16:39] Processing cycle had errors
+[2026-02-26 22:16:39] Orchestration cycle complete
+[2026-02-26 22:17:09] Starting orchestration cycle...
+[2026-02-26 22:17:09] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:17:09] Found 2 pending item(s)
+[2026-02-26 22:17:09] Triggering Qwen Code...
+[2026-02-26 22:17:09] ERROR: Qwen Code not found. Please install Qwen Code first.
+[2026-02-26 22:17:09] Processing cycle had errors
+[2026-02-26 22:17:09] Orchestration cycle complete
+[2026-02-26 22:17:39] Starting orchestration cycle...
+[2026-02-26 22:17:39] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:17:39] Found 2 pending item(s)
+[2026-02-26 22:17:39] Triggering Qwen Code...
+[2026-02-26 22:17:39] ERROR: Qwen Code not found. Please install Qwen Code first.
+[2026-02-26 22:17:39] Processing cycle had errors
+[2026-02-26 22:17:39] Orchestration cycle complete
+[2026-02-26 22:18:09] Starting orchestration cycle...
+[2026-02-26 22:18:09] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:18:09] Found 2 pending item(s)
+[2026-02-26 22:18:09] Triggering Qwen Code...
+[2026-02-26 22:18:09] ERROR: Qwen Code not found. Please install Qwen Code first.
+[2026-02-26 22:18:09] Processing cycle had errors
+[2026-02-26 22:18:09] Orchestration cycle complete
+[2026-02-26 22:18:39] Starting orchestration cycle...
+[2026-02-26 22:18:39] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:18:39] Found 2 pending item(s)
+[2026-02-26 22:18:39] Triggering Qwen Code...
+[2026-02-26 22:18:39] ERROR: Qwen Code not found. Please install Qwen Code first.
+[2026-02-26 22:18:39] Processing cycle had errors
+[2026-02-26 22:18:39] Orchestration cycle complete
+[2026-02-26 22:19:09] Starting orchestration cycle...
+[2026-02-26 22:19:09] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:19:09] Found 2 pending item(s)
+[2026-02-26 22:19:09] Triggering Qwen Code...
+[2026-02-26 22:19:09] ERROR: Qwen Code not found. Please install Qwen Code first.
+[2026-02-26 22:19:09] Processing cycle had errors
+[2026-02-26 22:19:09] Orchestration cycle complete
+[2026-02-26 22:19:39] Starting orchestration cycle...
+[2026-02-26 22:19:39] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:19:39] Found 2 pending item(s)
+[2026-02-26 22:19:39] Triggering Qwen Code...
+[2026-02-26 22:19:39] ERROR: Qwen Code not found. Please install Qwen Code first.
+[2026-02-26 22:19:39] Processing cycle had errors
+[2026-02-26 22:19:39] Orchestration cycle complete
+[2026-02-26 22:20:09] Starting orchestration cycle...
+[2026-02-26 22:20:09] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:20:09] Found 2 pending item(s)
+[2026-02-26 22:20:09] Triggering Qwen Code...
+[2026-02-26 22:20:09] ERROR: Qwen Code not found. Please install Qwen Code first.
+[2026-02-26 22:20:09] Processing cycle had errors
+[2026-02-26 22:20:09] Orchestration cycle complete
+[2026-02-26 22:20:39] Starting orchestration cycle...
+[2026-02-26 22:20:39] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:20:39] Found 2 pending item(s)
+[2026-02-26 22:20:39] Triggering Qwen Code...
+[2026-02-26 22:20:39] ERROR: Qwen Code not found. Please install Qwen Code first.
+[2026-02-26 22:20:39] Processing cycle had errors
+[2026-02-26 22:20:39] Orchestration cycle complete
+[2026-02-26 22:21:09] Starting orchestration cycle...
+[2026-02-26 22:21:09] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:21:09] Found 2 pending item(s)
+[2026-02-26 22:21:09] Triggering Qwen Code...
+[2026-02-26 22:21:09] ERROR: Qwen Code not found. Please install Qwen Code first.
+[2026-02-26 22:21:09] Processing cycle had errors
+[2026-02-26 22:21:09] Orchestration cycle complete
+[2026-02-26 22:21:39] Starting orchestration cycle...
+[2026-02-26 22:21:39] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:21:39] Found 2 pending item(s)
+[2026-02-26 22:21:39] Triggering Qwen Code...
+[2026-02-26 22:21:39] ERROR: Qwen Code not found. Please install Qwen Code first.
+[2026-02-26 22:21:39] Processing cycle had errors
+[2026-02-26 22:21:39] Orchestration cycle complete
+[2026-02-26 22:22:09] Starting orchestration cycle...
+[2026-02-26 22:22:09] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:22:09] Found 2 pending item(s)
+[2026-02-26 22:22:09] Triggering Qwen Code...
+[2026-02-26 22:22:09] ERROR: Qwen Code not found. Please install Qwen Code first.
+[2026-02-26 22:22:09] Processing cycle had errors
+[2026-02-26 22:22:09] Orchestration cycle complete
+[2026-02-26 22:22:39] Starting orchestration cycle...
+[2026-02-26 22:22:39] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:22:39] Found 2 pending item(s)
+[2026-02-26 22:22:39] Triggering Qwen Code...
+[2026-02-26 22:22:39] ERROR: Qwen Code not found. Please install Qwen Code first.
+[2026-02-26 22:22:39] Processing cycle had errors
+[2026-02-26 22:22:39] Orchestration cycle complete
+[2026-02-26 22:23:09] Starting orchestration cycle...
+[2026-02-26 22:23:09] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:23:09] Found 2 pending item(s)
+[2026-02-26 22:23:09] Triggering Qwen Code...
+[2026-02-26 22:23:09] ERROR: Qwen Code not found. Please install Qwen Code first.
+[2026-02-26 22:23:09] Processing cycle had errors
+[2026-02-26 22:23:09] Orchestration cycle complete
+[2026-02-26 22:23:39] Starting orchestration cycle...
+[2026-02-26 22:23:39] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:23:39] Found 2 pending item(s)
+[2026-02-26 22:23:39] Triggering Qwen Code...
+[2026-02-26 22:23:39] ERROR: Qwen Code not found. Please install Qwen Code first.
+[2026-02-26 22:23:39] Processing cycle had errors
+[2026-02-26 22:23:39] Orchestration cycle complete
+[2026-02-26 22:24:09] Starting orchestration cycle...
+[2026-02-26 22:24:09] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:24:09] Found 2 pending item(s)
+[2026-02-26 22:24:09] Triggering Qwen Code...
+[2026-02-26 22:24:09] ERROR: Qwen Code not found. Please install Qwen Code first.
+[2026-02-26 22:24:09] Processing cycle had errors
+[2026-02-26 22:24:09] Orchestration cycle complete
+[2026-02-26 22:24:39] Starting orchestration cycle...
+[2026-02-26 22:24:39] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:24:39] Found 2 pending item(s)
+[2026-02-26 22:24:39] Triggering Qwen Code...
+[2026-02-26 22:24:40] ERROR: Qwen Code not found. Please install Qwen Code first.
+[2026-02-26 22:24:40] Processing cycle had errors
+[2026-02-26 22:24:40] Orchestration cycle complete
+[2026-02-26 22:25:10] Starting orchestration cycle...
+[2026-02-26 22:25:10] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:25:10] Found 2 pending item(s)
+[2026-02-26 22:25:10] Triggering Qwen Code...
+[2026-02-26 22:25:10] ERROR: Qwen Code not found. Please install Qwen Code first.
+[2026-02-26 22:25:10] Processing cycle had errors
+[2026-02-26 22:25:10] Orchestration cycle complete
+[2026-02-26 22:25:40] Starting orchestration cycle...
+[2026-02-26 22:25:40] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:25:40] Found 2 pending item(s)
+[2026-02-26 22:25:40] Triggering Qwen Code...
+[2026-02-26 22:25:40] ERROR: Qwen Code not found. Please install Qwen Code first.
+[2026-02-26 22:25:40] Processing cycle had errors
+[2026-02-26 22:25:40] Orchestration cycle complete
+[2026-02-26 22:26:10] Starting orchestration cycle...
+[2026-02-26 22:26:10] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:26:10] Found 2 pending item(s)
+[2026-02-26 22:26:10] Triggering Qwen Code...
+[2026-02-26 22:26:10] ERROR: Qwen Code not found. Please install Qwen Code first.
+[2026-02-26 22:26:10] Processing cycle had errors
+[2026-02-26 22:26:10] Orchestration cycle complete
+[2026-02-26 22:26:40] Starting orchestration cycle...
+[2026-02-26 22:26:40] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:26:40] Found 2 pending item(s)
+[2026-02-26 22:26:40] Triggering Qwen Code...
+[2026-02-26 22:26:40] ERROR: Qwen Code not found. Please install Qwen Code first.
+[2026-02-26 22:26:40] Processing cycle had errors
+[2026-02-26 22:26:40] Orchestration cycle complete
+[2026-02-26 22:27:10] Starting orchestration cycle...
+[2026-02-26 22:27:10] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:27:10] Found 2 pending item(s)
+[2026-02-26 22:27:10] Triggering Qwen Code...
+[2026-02-26 22:27:10] ERROR: Qwen Code not found. Please install Qwen Code first.
+[2026-02-26 22:27:10] Processing cycle had errors
+[2026-02-26 22:27:10] Orchestration cycle complete
+[2026-02-26 22:27:40] Starting orchestration cycle...
+[2026-02-26 22:27:40] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:27:40] Found 2 pending item(s)
+[2026-02-26 22:27:40] Triggering Qwen Code...
+[2026-02-26 22:27:40] ERROR: Qwen Code not found. Please install Qwen Code first.
+[2026-02-26 22:27:40] Processing cycle had errors
+[2026-02-26 22:27:40] Orchestration cycle complete
+[2026-02-26 22:28:10] Starting orchestration cycle...
+[2026-02-26 22:28:10] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:28:10] Found 2 pending item(s)
+[2026-02-26 22:28:10] Triggering Qwen Code...
+[2026-02-26 22:28:10] ERROR: Qwen Code not found. Please install Qwen Code first.
+[2026-02-26 22:28:10] Processing cycle had errors
+[2026-02-26 22:28:10] Orchestration cycle complete
+[2026-02-26 22:28:40] Starting orchestration cycle...
+[2026-02-26 22:28:40] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:28:40] Found 2 pending item(s)
+[2026-02-26 22:28:40] Triggering Qwen Code...
+[2026-02-26 22:28:40] ERROR: Qwen Code not found. Please install Qwen Code first.
+[2026-02-26 22:28:40] Processing cycle had errors
+[2026-02-26 22:28:40] Orchestration cycle complete
+[2026-02-26 22:29:10] Starting orchestration cycle...
+[2026-02-26 22:29:10] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:29:10] Found 2 pending item(s)
+[2026-02-26 22:29:10] Triggering Qwen Code...
+[2026-02-26 22:29:10] ERROR: Qwen Code not found. Please install Qwen Code first.
+[2026-02-26 22:29:10] Processing cycle had errors
+[2026-02-26 22:29:10] Orchestration cycle complete
+[2026-02-26 22:29:40] Starting orchestration cycle...
+[2026-02-26 22:29:40] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:29:40] Found 2 pending item(s)
+[2026-02-26 22:29:40] Triggering Qwen Code...
+[2026-02-26 22:29:40] ERROR: Qwen Code not found. Please install Qwen Code first.
+[2026-02-26 22:29:40] Processing cycle had errors
+[2026-02-26 22:29:40] Orchestration cycle complete
+[2026-02-26 22:30:10] Starting orchestration cycle...
+[2026-02-26 22:30:10] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:30:10] Found 2 pending item(s)
+[2026-02-26 22:30:10] Triggering Qwen Code...
+[2026-02-26 22:30:10] ERROR: Qwen Code not found. Please install Qwen Code first.
+[2026-02-26 22:30:10] Processing cycle had errors
+[2026-02-26 22:30:10] Orchestration cycle complete
+[2026-02-26 22:30:40] Starting orchestration cycle...
+[2026-02-26 22:30:40] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:30:40] Found 2 pending item(s)
+[2026-02-26 22:30:40] Triggering Qwen Code...
+[2026-02-26 22:30:40] ERROR: Qwen Code not found. Please install Qwen Code first.
+[2026-02-26 22:30:40] Processing cycle had errors
+[2026-02-26 22:30:40] Orchestration cycle complete
+[2026-02-26 22:31:10] Starting orchestration cycle...
+[2026-02-26 22:31:10] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:31:10] Found 2 pending item(s)
+[2026-02-26 22:31:10] Triggering Qwen Code...
+[2026-02-26 22:31:10] ERROR: Qwen Code not found. Please install Qwen Code first.
+[2026-02-26 22:31:10] Processing cycle had errors
+[2026-02-26 22:31:10] Orchestration cycle complete
+[2026-02-26 22:31:40] Starting orchestration cycle...
+[2026-02-26 22:31:40] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:31:40] Found 2 pending item(s)
+[2026-02-26 22:31:40] Triggering Qwen Code...
+[2026-02-26 22:31:40] ERROR: Qwen Code not found. Please install Qwen Code first.
+[2026-02-26 22:31:40] Processing cycle had errors
+[2026-02-26 22:31:40] Orchestration cycle complete
+[2026-02-26 22:32:10] Starting orchestration cycle...
+[2026-02-26 22:32:10] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:32:10] Found 2 pending item(s)
+[2026-02-26 22:32:10] Triggering Qwen Code...
+[2026-02-26 22:32:10] ERROR: Qwen Code not found. Please install Qwen Code first.
+[2026-02-26 22:32:10] Processing cycle had errors
+[2026-02-26 22:32:10] Orchestration cycle complete
+[2026-02-26 22:32:40] Starting orchestration cycle...
+[2026-02-26 22:32:40] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:32:40] Found 2 pending item(s)
+[2026-02-26 22:32:40] Triggering Qwen Code...
+[2026-02-26 22:32:40] ERROR: Qwen Code not found. Please install Qwen Code first.
+[2026-02-26 22:32:40] Processing cycle had errors
+[2026-02-26 22:32:40] Orchestration cycle complete
+[2026-02-26 22:35:49] Starting continuous orchestration (check interval: 30s)
+[2026-02-26 22:35:49] Starting orchestration cycle...
+[2026-02-26 22:35:49] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:35:49] Found 2 pending item(s)
+[2026-02-26 22:35:49] Triggering Qwen Code...
+[2026-02-26 22:35:49] ERROR: Qwen Code not found. Please install Qwen Code first.
+[2026-02-26 22:35:49] Processing cycle had errors
+[2026-02-26 22:35:49] Orchestration cycle complete
+[2026-02-26 22:36:19] Starting orchestration cycle...
+[2026-02-26 22:36:19] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:36:19] Found 2 pending item(s)
+[2026-02-26 22:36:19] Triggering Qwen Code...
+[2026-02-26 22:36:19] ERROR: Qwen Code not found. Please install Qwen Code first.
+[2026-02-26 22:36:19] Processing cycle had errors
+[2026-02-26 22:36:19] Orchestration cycle complete
+[2026-02-26 22:36:49] Starting orchestration cycle...
+[2026-02-26 22:36:49] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:36:49] Found 2 pending item(s)
+[2026-02-26 22:36:49] Triggering Qwen Code...
+[2026-02-26 22:36:49] ERROR: Qwen Code not found. Please install Qwen Code first.
+[2026-02-26 22:36:49] Processing cycle had errors
+[2026-02-26 22:36:49] Orchestration cycle complete
+[2026-02-26 22:37:19] Starting orchestration cycle...
+[2026-02-26 22:37:19] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:37:19] Found 2 pending item(s)
+[2026-02-26 22:37:19] Triggering Qwen Code...
+[2026-02-26 22:37:19] ERROR: Qwen Code not found. Please install Qwen Code first.
+[2026-02-26 22:37:19] Processing cycle had errors
+[2026-02-26 22:37:19] Orchestration cycle complete
+[2026-02-26 22:37:49] Starting orchestration cycle...
+[2026-02-26 22:37:49] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:37:49] Found 2 pending item(s)
+[2026-02-26 22:37:49] Triggering Qwen Code...
+[2026-02-26 22:37:49] ERROR: Qwen Code not found. Please install Qwen Code first.
+[2026-02-26 22:37:49] Processing cycle had errors
+[2026-02-26 22:37:49] Orchestration cycle complete
+[2026-02-26 22:38:19] Starting orchestration cycle...
+[2026-02-26 22:38:19] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:38:19] Found 2 pending item(s)
+[2026-02-26 22:38:19] Triggering Qwen Code...
+[2026-02-26 22:38:19] ERROR: Qwen Code not found. Please install Qwen Code first.
+[2026-02-26 22:38:19] Processing cycle had errors
+[2026-02-26 22:38:19] Orchestration cycle complete
+[2026-02-26 22:38:49] Starting orchestration cycle...
+[2026-02-26 22:38:49] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:38:49] Found 2 pending item(s)
+[2026-02-26 22:38:49] Triggering Qwen Code...
+[2026-02-26 22:38:49] ERROR: Qwen Code not found. Please install Qwen Code first.
+[2026-02-26 22:38:49] Processing cycle had errors
+[2026-02-26 22:38:49] Orchestration cycle complete
+[2026-02-26 22:39:19] Starting orchestration cycle...
+[2026-02-26 22:39:19] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:39:19] Found 2 pending item(s)
+[2026-02-26 22:39:19] Triggering Qwen Code...
+[2026-02-26 22:39:19] ERROR: Qwen Code not found. Please install Qwen Code first.
+[2026-02-26 22:39:19] Processing cycle had errors
+[2026-02-26 22:39:19] Orchestration cycle complete
+[2026-02-26 22:39:49] Starting orchestration cycle...
+[2026-02-26 22:39:49] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:39:49] Found 2 pending item(s)
+[2026-02-26 22:39:49] Triggering Qwen Code...
+[2026-02-26 22:39:49] ERROR: Qwen Code not found. Please install Qwen Code first.
+[2026-02-26 22:39:49] Processing cycle had errors
+[2026-02-26 22:39:49] Orchestration cycle complete
+[2026-02-26 22:40:19] Starting orchestration cycle...
+[2026-02-26 22:40:19] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:40:19] Found 2 pending item(s)
+[2026-02-26 22:40:19] Triggering Qwen Code...
+[2026-02-26 22:40:19] ERROR: Qwen Code not found. Please install Qwen Code first.
+[2026-02-26 22:40:19] Processing cycle had errors
+[2026-02-26 22:40:19] Orchestration cycle complete
+[2026-02-26 22:42:15] Starting continuous orchestration (check interval: 30s)
+[2026-02-26 22:42:15] Starting orchestration cycle...
+[2026-02-26 22:42:15] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:42:15] Found 2 pending item(s)
+[2026-02-26 22:42:15] Triggering Qwen Code...
+[2026-02-26 22:43:10] Qwen Code completed successfully
+[2026-02-26 22:43:10] Processing cycle complete
+[2026-02-26 22:43:10] Orchestration cycle complete
+[2026-02-26 22:43:40] Starting orchestration cycle...
+[2026-02-26 22:43:40] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:43:40] Found 2 pending item(s)
+[2026-02-26 22:43:40] Triggering Qwen Code...
+[2026-02-26 22:45:12] Qwen Code completed successfully
+[2026-02-26 22:45:12] Processing cycle complete
+[2026-02-26 22:45:12] Orchestration cycle complete
+[2026-02-26 22:45:42] Starting orchestration cycle...
+[2026-02-26 22:45:42] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:45:42] Found 2 pending item(s)
+[2026-02-26 22:45:42] Triggering Qwen Code...
+[2026-02-26 22:46:49] Qwen Code completed successfully
+[2026-02-26 22:46:49] Processing cycle complete
+[2026-02-26 22:46:49] Orchestration cycle complete
+[2026-02-26 22:47:19] Starting orchestration cycle...
+[2026-02-26 22:47:19] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:47:19] Found 2 pending item(s)
+[2026-02-26 22:47:19] Triggering Qwen Code...
+[2026-02-26 22:47:49] Qwen Code completed successfully
+[2026-02-26 22:47:49] Processing cycle complete
+[2026-02-26 22:47:49] Orchestration cycle complete
+[2026-02-26 22:48:19] Starting orchestration cycle...
+[2026-02-26 22:48:19] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:48:19] Found 2 pending item(s)
+[2026-02-26 22:48:19] Triggering Qwen Code...
+[2026-02-26 22:49:06] Qwen Code completed successfully
+[2026-02-26 22:49:06] Processing cycle complete
+[2026-02-26 22:49:06] Orchestration cycle complete
+[2026-02-26 22:49:36] Starting orchestration cycle...
+[2026-02-26 22:49:36] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:49:36] Found 2 pending item(s)
+[2026-02-26 22:49:36] Triggering Qwen Code...
+[2026-02-26 22:50:35] Qwen Code completed successfully
+[2026-02-26 22:50:35] Processing cycle complete
+[2026-02-26 22:50:35] Orchestration cycle complete
+[2026-02-26 22:51:05] Starting orchestration cycle...
+[2026-02-26 22:51:05] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:51:05] Found 2 pending item(s)
+[2026-02-26 22:51:05] Triggering Qwen Code...
+[2026-02-26 22:51:59] Qwen Code completed successfully
+[2026-02-26 22:51:59] Processing cycle complete
+[2026-02-26 22:51:59] Orchestration cycle complete
+[2026-02-26 22:52:29] Starting orchestration cycle...
+[2026-02-26 22:52:29] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:52:29] Found 2 pending item(s)
+[2026-02-26 22:52:29] Triggering Qwen Code...
+[2026-02-26 22:53:03] Qwen Code completed successfully
+[2026-02-26 22:53:03] Processing cycle complete
+[2026-02-26 22:53:03] Orchestration cycle complete
+[2026-02-26 22:53:33] Starting orchestration cycle...
+[2026-02-26 22:53:33] Dashboard updated: 2 pending, 0 in progress
+[2026-02-26 22:53:33] Found 2 pending item(s)
+[2026-02-26 22:53:33] Triggering Qwen Code...
